@@ -15,24 +15,29 @@ Final-year Computer Science and Engineering undergraduate at RGUKT Srikakulam, g
 
 ## Selected projects
 
-### [AI Study Companion](https://github.com/sampath-k26/AI-TUTOR) · Public source
+[Browse the full project index, newest first](projects/README.md).
 
-A document-grounded AI tutor that answers from uploaded PDFs with page-level citations. I built the retrieval-augmented generation (RAG) pipeline with pgvector and queued ingestion with pg-boss. Groq generates quiz questions and Gemini grades open-ended answers. The evaluation suite covers answer grounding, citations, quiz grading, recommendation relevance, and handling of untrusted prompts.
+### [School Management ERP](projects/school-management-erp.md) · December 2026
+
+My largest project by scope. A multi-school operations platform covering enrollment, staff, attendance, timetables, exams, notices, and reporting. Built with TypeScript, React, Fastify, and PostgreSQL, with local verification across roles and branches.
+
+### [ThermoLab](https://appliance-views.vercel.app/) · December 2026
+
+A bilingual English and Telugu learning platform with component views, guided lessons, and virtual practice. Built with Next.js and service workers for limited offline access. [Project brief](projects/additional-work.md#thermolab)
+
+### [Trackbit](projects/trackbit.md) · November 2026
+
+A productivity and personal finance app built with Next.js, Express.js, PostgreSQL, and Drizzle ORM. Tests cover user isolation, concurrent updates, and duplicate reminders.
+
+### [AI Study Companion](https://github.com/sampath-k26/AI-TUTOR) · September 2026
+
+A document-grounded AI tutor with retrieval-augmented generation (RAG), pgvector, page-level citations, and queued PDF ingestion. Groq generates quiz questions and Gemini grades open-ended answers. The evaluation suite checks grounding, citations, grading, and recommendation relevance.
 
 [Architecture](https://github.com/sampath-k26/AI-TUTOR/blob/main/docs/03-ARCHITECTURE.md) · [Evaluation suite](https://github.com/sampath-k26/AI-TUTOR/blob/main/docs/08-EVALUATION.md) · [Web app](https://ai-tutor-web-dusky.vercel.app/)
 
-### [UPSC Compass](projects/upsc-compass.md) · Case study
+### [UPSC Compass](projects/upsc-compass.md) · August 2026
 
-An AI study and assessment dashboard built with Next.js, TypeScript, and PostgreSQL. I built syllabus tracking, quizzes, mock tests, and written-answer feedback, with OCR for PDFs and handwriting and request timeouts across a Gemini, Groq, and OpenRouter fallback chain.
-
-### [Trackbit](projects/trackbit.md) · Case study
-
-A productivity and personal finance app built with Next.js, Express.js, PostgreSQL, and Drizzle ORM. I implemented session authentication, user-scoped APIs, database transactions, and edit-conflict checks. Tests cover isolation between users, concurrent updates, and duplicate reminders.
-
-## More work
-
-- [My Life Calendar](https://github.com/sampath-k26/my-life-calendar) · A personal journal with calendar and timeline views, contextual search, and media uploads. Built with React, TypeScript, Express, and MongoDB.
-- [School Management ERP and ThermoLab project briefs](projects/additional-work.md) · TypeScript application architecture, bilingual learning, and offline web apps.
+A Next.js and PostgreSQL study dashboard with syllabus tracking, quizzes, mock tests, and written-answer feedback. Supports OCR and request fallback across Gemini, Groq, and OpenRouter.
 
 ## Technical skills
 
