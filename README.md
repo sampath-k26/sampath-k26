@@ -4,7 +4,7 @@
 
 Final-year Computer Science and Engineering undergraduate at RGUKT Srikakulam, graduating in 2027. I build document-grounded AI applications and full-stack products, with a focus on LLM evaluation, reliable APIs, and PostgreSQL.
 
-[Portfolio](https://sampath-portfolio-xi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sampath-kumar-kantamani-801878305/) · [Email](mailto:kantamanisampathkumar@gmail.com)
+[Portfolio](https://sampath-portfolio-xi.vercel.app/) · [Résumé](https://sampath-portfolio-xi.vercel.app/resume.html) · [LinkedIn](https://www.linkedin.com/in/sampath-kumar-kantamani-801878305/) · [Email](mailto:kantamanisampathkumar@gmail.com)
 
 ## Selected projects
 
@@ -21,6 +21,10 @@ An AI study and assessment dashboard built with Next.js, TypeScript, and Postgre
 ### [Trackbit](projects/trackbit.md) · Case study
 
 A productivity and personal finance app built with Next.js, Express.js, PostgreSQL, and Drizzle ORM. I implemented session authentication, user-scoped APIs, database transactions, and edit-conflict checks. Tests cover isolation between users, concurrent updates, and duplicate reminders.
+
+## More work
+
+[School Management ERP and ThermoLab project briefs](projects/additional-work.md) · TypeScript application architecture, bilingual learning, and offline web apps.
 
 ## Technical skills
 
