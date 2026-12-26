@@ -1,10 +1,17 @@
+<p><img src="assets/profile-banner.webp" width="900" alt="" /></p>
+
 # Sampath Kumar Kantamani
 
 **Software Developer · Applied AI & Full-Stack Engineering**
 
 Final-year Computer Science and Engineering undergraduate at RGUKT Srikakulam, graduating in 2027. I build document-grounded AI applications and full-stack products, with a focus on LLM evaluation, reliable APIs, and PostgreSQL.
 
-[Portfolio](https://sampath-portfolio-xi.vercel.app/) · [Résumé](https://sampath-portfolio-xi.vercel.app/resume.html) · [LinkedIn](https://www.linkedin.com/in/sampath-kumar-kantamani-801878305/) · [Email](mailto:kantamanisampathkumar@gmail.com)
+<p>
+  <a href="https://sampath-portfolio-xi.vercel.app/"><img src="assets/portfolio.png" width="20" height="20" alt="" />&nbsp;Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://sampath-portfolio-xi.vercel.app/resume.html"><img src="assets/resume.png" width="20" height="20" alt="" />&nbsp;Résumé</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sampath-kumar-kantamani-801878305/"><img src="assets/linkedin.png" width="20" height="20" alt="" />&nbsp;LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:kantamanisampathkumar@gmail.com"><img src="assets/email.png" width="20" height="20" alt="" />&nbsp;Email</a>
+</p>
 
 ## Selected projects
 
@@ -24,7 +31,8 @@ A productivity and personal finance app built with Next.js, Express.js, PostgreS
 
 ## More work
 
-[School Management ERP and ThermoLab project briefs](projects/additional-work.md) · TypeScript application architecture, bilingual learning, and offline web apps.
+- [My Life Calendar](https://github.com/sampath-k26/my-life-calendar) · A personal journal with calendar and timeline views, contextual search, and media uploads. Built with React, TypeScript, Express, and MongoDB.
+- [School Management ERP and ThermoLab project briefs](projects/additional-work.md) · TypeScript application architecture, bilingual learning, and offline web apps.
 
 ## Technical skills
 
