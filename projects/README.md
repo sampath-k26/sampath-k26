@@ -64,7 +64,7 @@ Multi-tenant post-discharge outreach prototype with campaign scheduling, backgro
 
 **Public source**
 
-Document-grounded AI tutor with pgvector retrieval, page-level citations, queued PDF ingestion, and adaptive quizzes. The LLM evaluation suite checks grounding, citation coverage, grading, and recommendation relevance. [Architecture](https://github.com/sampath-k26/AI-TUTOR/blob/main/docs/03-ARCHITECTURE.md) · [Evaluations](https://github.com/sampath-k26/AI-TUTOR/blob/main/docs/08-EVALUATION.md)
+Document-grounded AI tutor with pgvector retrieval, page-level citations, queued PDF ingestion, and adaptive quizzes. The LLM evaluation suite checks grounding, citation coverage, grading, and recommendation relevance. [Retrieval code](https://github.com/sampath-k26/AI-TUTOR/blob/main/apps/api/src/modules/ai/retrieval.ts) · [Evaluation runner](https://github.com/sampath-k26/AI-TUTOR/blob/main/apps/api/scripts/runEval.ts)
 
 ## August 2026
 

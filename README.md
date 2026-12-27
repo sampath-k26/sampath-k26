@@ -1,4 +1,8 @@
-<p><img src="assets/profile-banner.webp" width="900" alt="" /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sampath-k26/sampath-k26/main/assets/github-dino-banner-dark.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sampath-k26/sampath-k26/main/assets/github-dino-banner-light.webp" />
+  <img src="assets/github-dino-banner-light.webp" width="900" alt="" />
+</picture>
 
 # Sampath Kumar Kantamani
 
@@ -33,7 +37,7 @@ A productivity and personal finance app built with Next.js, Express.js, PostgreS
 
 A document-grounded AI tutor with retrieval-augmented generation (RAG), pgvector, page-level citations, and queued PDF ingestion. Groq generates quiz questions and Gemini grades open-ended answers. The evaluation suite checks grounding, citations, grading, and recommendation relevance.
 
-[Architecture](https://github.com/sampath-k26/AI-TUTOR/blob/main/docs/03-ARCHITECTURE.md) · [Evaluation suite](https://github.com/sampath-k26/AI-TUTOR/blob/main/docs/08-EVALUATION.md) · [Web app](https://ai-tutor-web-dusky.vercel.app/)
+[Retrieval code](https://github.com/sampath-k26/AI-TUTOR/blob/main/apps/api/src/modules/ai/retrieval.ts) · [Evaluation runner](https://github.com/sampath-k26/AI-TUTOR/blob/main/apps/api/scripts/runEval.ts) · [Web app](https://ai-tutor-web-dusky.vercel.app/)
 
 ### [UPSC Compass](projects/upsc-compass.md) · August 2026
 
