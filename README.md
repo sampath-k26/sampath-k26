@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sampath-k26/sampath-k26/main/assets/github-dino-banner-dark.webp" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sampath-k26/sampath-k26/main/assets/github-dino-banner-light.webp" />
-  <img src="assets/github-dino-banner-light.webp" width="900" alt="" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sampath-k26/sampath-k26/main/assets/chrome-dino-banner-dark.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sampath-k26/sampath-k26/main/assets/chrome-dino-banner-light.webp" />
+  <img src="assets/chrome-dino-banner-light.webp" width="900" alt="" />
 </picture>
 
 # Sampath Kumar Kantamani
