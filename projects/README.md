@@ -6,6 +6,14 @@ Projects are ordered by their latest recorded repository activity. For local pro
 
 ## December 2026
 
+### [Northstar · Agentic AI Support Assistant](northstar.md)
+
+**Public source · Live deployment**
+
+Stateful IT support agent with LangGraph routing, LangChain tool execution, checkpointed human approval for ticket creation, and cross-conversation user memory. Uses Gemini embeddings, pgvector and NVIDIA Nemotron for cited, streamed RAG answers. Deployed on Vercel with Neon PostgreSQL and verified with 15 automated tests.
+
+[Source code](https://github.com/sampath-k26/AI-SUPPORT-ASSISTANT) · [Live demo](https://ai-support-assistant-ebon.vercel.app/)
+
 ### [School Management ERP](school-management-erp.md)
 
 **Private source · Engineering case study**

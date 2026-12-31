@@ -6,9 +6,9 @@
 
 # Sampath Kumar Kantamani
 
-**Software Developer · Applied AI & Full-Stack Engineering**
+**Software Developer · Agentic AI & Full-Stack Engineering**
 
-Final-year Computer Science and Engineering undergraduate at RGUKT Srikakulam, graduating in 2027. I build document-grounded AI applications and full-stack products, with a focus on LLM evaluation, reliable APIs, and PostgreSQL.
+Final-year Computer Science and Engineering undergraduate at RGUKT Srikakulam, graduating in 2027. I build stateful AI agents, document-grounded applications, and full-stack products using TypeScript, React, Node.js, LangChain, LangGraph, and PostgreSQL. My work focuses on retrieval-augmented generation (RAG), persistent memory, human-in-the-loop workflows, and reliable APIs.
 
 <p>
   <a href="https://sampath-portfolio-xi.vercel.app/"><img src="assets/portfolio.png" width="20" height="20" alt="" />&nbsp;Portfolio</a> &nbsp;·&nbsp;
@@ -17,35 +17,49 @@ Final-year Computer Science and Engineering undergraduate at RGUKT Srikakulam, g
   <a href="mailto:kantamanisampathkumar@gmail.com"><img src="assets/email.png" width="20" height="20" alt="" />&nbsp;Email</a>
 </p>
 
+## Experience
+
+**Software Development Engineer Intern · Zopkit** | May – Oct 2026
+
+Owned a project management tool end to end with React, TypeScript, Fastify, and PostgreSQL. Built organization- and project-scoped role-based access control (RBAC), configurable role and form templates, and resolved assignment and approval workflow bugs.
+
 ## Selected projects
 
 [Browse the full project index, newest first](projects/README.md).
 
-### [School Management ERP](projects/school-management-erp.md) · December 2026
+### [Northstar · Agentic AI Support Assistant](projects/northstar.md) · December 2026
 
-My largest project by scope. A multi-school operations platform covering enrollment, staff, attendance, timetables, exams, notices, and reporting. Built with TypeScript, React, Fastify, and PostgreSQL, with local verification across roles and branches.
+A stateful IT helpdesk with LangGraph conditional routing, LangChain tools, persistent user memory and human approval for support tickets. PDF ingestion, Gemini embeddings, pgvector retrieval and NVIDIA Nemotron power cited, streamed responses. Deployed on Vercel with Neon PostgreSQL and verified with 15 automated tests and live production testing.
 
-### [ThermoLab](https://appliance-views.vercel.app/) · December 2026
+[GitHub](https://github.com/sampath-k26/AI-SUPPORT-ASSISTANT) · [Live demo](https://ai-support-assistant-ebon.vercel.app/) · [Architecture](https://github.com/sampath-k26/AI-SUPPORT-ASSISTANT/blob/main/docs/architecture.md)
 
-A bilingual English and Telugu learning platform with component views, guided lessons, and virtual practice. Built with Next.js and service workers for limited offline access. [Project brief](projects/additional-work.md#thermolab)
+### [AI Study Companion · Document-Grounded AI Tutor](https://github.com/sampath-k26/AI-TUTOR) · September 2026
 
-### [Trackbit](projects/trackbit.md) · November 2026
+A document-grounded AI tutor with page-aware RAG, pgvector, page-level citations and queued PDF ingestion. Groq generates quizzes and Gemini grades open-ended answers. Automated LLM evaluations cover grounding, citations, prompt injection, grading and recommendation relevance. The application includes schema validation, retries and AI-call telemetry.
 
-A productivity and personal finance app built with Next.js, Express.js, PostgreSQL, and Drizzle ORM. Tests cover user isolation, concurrent updates, and duplicate reminders.
-
-### [AI Study Companion](https://github.com/sampath-k26/AI-TUTOR) · September 2026
-
-A document-grounded AI tutor with retrieval-augmented generation (RAG), pgvector, page-level citations, and queued PDF ingestion. Groq generates quiz questions and Gemini grades open-ended answers. The evaluation suite checks grounding, citations, grading, and recommendation relevance.
-
-[Retrieval code](https://github.com/sampath-k26/AI-TUTOR/blob/main/apps/api/src/modules/ai/retrieval.ts) · [Evaluation runner](https://github.com/sampath-k26/AI-TUTOR/blob/main/apps/api/scripts/runEval.ts) · [Web app](https://ai-tutor-web-dusky.vercel.app/)
+[Retrieval code](https://github.com/sampath-k26/AI-TUTOR/blob/main/apps/api/src/modules/ai/retrieval.ts) · [Evaluation runner](https://github.com/sampath-k26/AI-TUTOR/blob/main/apps/api/scripts/runEval.ts) · [Live demo](https://ai-tutor-web-dusky.vercel.app/)
 
 ### [UPSC Compass](projects/upsc-compass.md) · August 2026
 
-A Next.js and PostgreSQL study dashboard with syllabus tracking, quizzes, mock tests, and written-answer feedback. Supports OCR and request fallback across Gemini, Groq, and OpenRouter.
+A Next.js and PostgreSQL study dashboard for syllabus tracking, AI quizzes, mock tests and written-answer feedback. Supports OCR, request timeouts and provider fallback across Gemini, Groq and OpenRouter.
+
+### [School Management ERP](projects/school-management-erp.md) · December 2026
+
+A multi-school operations platform covering enrollment, staff, attendance, timetables, exams, notices and reporting. Built with TypeScript, React, Fastify and PostgreSQL, with local verification across roles and branches.
+
+### [ThermoLab](https://appliance-views.vercel.app/) · December 2026
+
+A bilingual English and Telugu learning platform with component views, guided lessons and virtual practice. Built with Next.js and service workers for limited offline access. [Project brief](projects/additional-work.md#thermolab)
+
+### [Trackbit](projects/trackbit.md) · November 2026
+
+A productivity and personal finance app built with Next.js, Express.js, PostgreSQL and Drizzle ORM. Tests cover user isolation, concurrent updates and duplicate reminders.
 
 ## Technical skills
 
-- **Applied AI** · Retrieval-augmented generation, LangChain, LangGraph, pgvector, structured outputs, LLM evaluation, OCR
-- **Languages and UI** · TypeScript, Python, JavaScript, SQL, React, Next.js
-- **Backend and data** · Node.js, Express.js, Fastify, REST APIs, PostgreSQL, Supabase, Drizzle ORM
-- **Tooling** · Git, Docker, Vitest, Vercel
+- **Agentic AI** · LangChain, LangGraph, tool calling, conditional routing, human-in-the-loop workflows, persistent memory, checkpointing, MCP integrations
+- **LLMs and RAG** · NVIDIA Nemotron, Gemini, Groq, OpenRouter, document chunking, embeddings, pgvector, structured outputs, prompt design
+- **Languages and frontend** · TypeScript, JavaScript, Python, SQL, C, React, Next.js, TanStack Query, Redux Toolkit, Tailwind CSS
+- **Backend and data** · Node.js, Express.js, Fastify, REST APIs, PostgreSQL, MongoDB, Neon, Supabase, Drizzle ORM
+- **Quality and reliability** · LLM evaluation, prompt injection testing, retries, fallback, logging, validation, Vitest
+- **Tooling and cloud** · Git, Docker, Vercel, Sentry, OCR, Kubernetes (fundamentals)
